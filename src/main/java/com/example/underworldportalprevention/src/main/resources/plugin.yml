@@ -1,0 +1,5 @@
+name: UnderworldPortalPrevention
+version: 1.0.0
+main: com.example.underworldportalprevention.UnderworldPortalPrevention
+api-version: '26.2'
+description: Prevents automatic Nether portal creation in the underworld
